@@ -18,3 +18,5 @@ Architektura z tablicy w modelu C4 (diagramy C1–C4 i diagram dynamiczny): [doc
 Baza danych i API w Supabase (zapis wyniku, ranking Top 10): [supabase](supabase/README.md).
 
 Gra Snake na micro:bit (MakeCode, JavaScript): [microbit/main.ts](microbit/main.ts).
+
+Strona z rankingiem na żywo: https://aszklarski.github.io/microbit-arcade-ranking/ (kod: [web](web/README.md)).
